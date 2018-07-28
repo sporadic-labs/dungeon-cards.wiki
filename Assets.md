@@ -2,11 +2,11 @@
 
 ## Cards
 
-[ ] Card Back
+- [ ] Card Back
 
-[ ] Card Blank
-[ ] Card Shadow
-[ ] Energy Background Icon
+- [ ] Card Blank
+- [ ] Card Shadow
+- [ ] Energy Background Icon
 
 [ ] Attack 1
 [ ] Attack 3 Vertical
