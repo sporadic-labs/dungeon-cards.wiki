@@ -3,11 +3,9 @@
 ## Cards
 
 - [ ] Card Back
-
 - [ ] Card Blank
 - [ ] Card Shadow
 - [ ] Energy Background Icon
-
 - [ ] Attack 1
 - [ ] Attack 3 Vertical
 - [ ] Attack 3 Horizontal
@@ -49,7 +47,6 @@
 
 - [ ] Book Binding and lower pages
 - [ ] Flipping Pages Animation
-
 - [ ] Attack 1
 - [ ] Attack 3 Vertical
 - [ ] Attack 3 Horizontal
